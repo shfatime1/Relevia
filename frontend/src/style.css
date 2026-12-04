@@ -67,6 +67,7 @@ button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible{ou
 /* Light and dark appearance */
 .theme-toggle{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:40px;padding:0 12px;border:1px solid #dce7d8;border-radius:10px;background:#fff;color:#3e5b44;font-size:12px;font-weight:700;white-space:nowrap}
 .theme-toggle:hover{background:#edf5e9;border-color:#abc7a3}
+.detail-action{border:0}
 @media(max-width:760px){.header-inner{gap:12px}.theme-toggle{margin-left:auto;min-width:40px;padding:0 10px}.theme-toggle span{display:none}.mobile-menu-btn{margin-left:0}}
 
 :root[data-theme='dark']{color-scheme:dark;color:#e6f0e4;background:#121b16}
